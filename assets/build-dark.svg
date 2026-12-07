@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="246" viewBox="0 0 880 246" role="img" aria-label="What I build: AI agents &amp; MCP servers, Telegram bots &amp; Mini Apps, Web apps &amp; dashboards, Self-hosted infrastructure">
+<style>
+text{font:400 14px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;fill:#e5e9f0}
+.t{font-weight:600;font-size:18px;fill:#88c0d0}
+.s{font-size:12px;fill:#9aa5ba}
+.b{font-weight:600}
+.h{font-size:16px}
+.big{font-size:22px;font-weight:700}
+.f{animation:fade .5s ease-out both}
+@keyframes fade{from{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="879" height="245" rx="6" fill="#2e3440" stroke="#434c5e"/>
+<g class="f" style="animation-delay:150ms"><rect x="25" y="25" width="405" height="88" rx="8" fill="#343b49" stroke="#434c5e"/><rect x="45" y="45" width="48" height="48" rx="10" fill="#3c4956"/><g transform="translate(53 53)" fill="none" stroke="#88c0d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="7" r="4"/><circle cx="6" cy="25" r="4"/><circle cx="26" cy="25" r="4"/><path d="M14 10.5 8 21.5M18 10.5l6 11M10 25h12"/></g><text x="113" y="65" class="b h">AI agents &amp; MCP servers</text><text x="113" y="87" class="s">Claude · OpenAI · Model Context Protocol</text></g><g class="f" style="animation-delay:270ms"><rect x="450" y="25" width="405" height="88" rx="8" fill="#343b49" stroke="#434c5e"/><rect x="470" y="45" width="48" height="48" rx="10" fill="#3c4956"/><g transform="translate(478 53)" fill="none" stroke="#88c0d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M29 4 3 14l9 4 3 10 5-7 7 5z"/><path d="m12 18 17-14"/></g><text x="538" y="65" class="b h">Telegram bots &amp; Mini Apps</text><text x="538" y="87" class="s">aiogram · grammY · python-telegram-bot</text></g><g class="f" style="animation-delay:390ms"><rect x="25" y="133" width="405" height="88" rx="8" fill="#343b49" stroke="#434c5e"/><rect x="45" y="153" width="48" height="48" rx="10" fill="#3c4956"/><g transform="translate(53 161)" fill="none" stroke="#88c0d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 11h26M9 22v-4M15 22v-7M21 22v-5"/></g><text x="113" y="173" class="b h">Web apps &amp; dashboards</text><text x="113" y="195" class="s">React · Vite · Express · SQLite</text></g><g class="f" style="animation-delay:510ms"><rect x="450" y="133" width="405" height="88" rx="8" fill="#343b49" stroke="#434c5e"/><rect x="470" y="153" width="48" height="48" rx="10" fill="#3c4956"/><g transform="translate(478 161)" fill="none" stroke="#88c0d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="10" rx="2"/><rect x="4" y="18" width="24" height="10" rx="2"/><path d="M9 9h.01M9 23h.01M14 9h9M14 23h9"/></g><text x="538" y="173" class="b h">Self-hosted infrastructure</text><text x="538" y="195" class="s">Docker Compose · Linux · GitHub Actions</text></g>
+</svg>
